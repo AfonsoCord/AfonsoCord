@@ -17,7 +17,7 @@ My thesis is a pair trading system for S&P 500 stocks. An LSTM forecasts the spr
 - [job-market-data-lake-pipeline](https://github.com/AfonsoCord/job-market-data-lake-pipeline): a Pentaho ETL that merges 9 datasets on the global AI job market into a star schema on Supabase, with a random forest forecast of job openings and Tableau dashboards.
 - [lapd-crime-dashboard](https://github.com/AfonsoCord/lapd-crime-dashboard): a Plotly Dash dashboard over more than 3 million LAPD crime incidents from 2010 to 2024. GeoPandas maps each incident to a council district, and a user interview guided the final fixes.
 - [AWS-System-Design](https://github.com/AfonsoCord/AWS-System-Design): a banking loan platform on AWS. A Step Functions workflow runs Lambda functions that compute a credit score, the data lives in MySQL behind a Django REST API, and customers log in with AWS Rekognition.
-- [bayesian-insurance-decision-model](https://github.com/AfonsoCord/bayesian-insurance-decision-model): predicts whether a person buys health insurance from 9 variables on 600 people, fusing Bayesian probabilities. Dropping two noisy variables raised accuracy from 0.820 to 0.838.
+- [bayesian-insurance-decision-model](https://github.com/AfonsoCord/bayesian-insurance-decision-model): predicts whether a person buys health insurance from 9 variables on 600 people, fusing Bayesian probabilities. Dropping the insurer's suggestion and physical status raised accuracy from 0.820 to 0.838.
 - [artbench-generative-models](https://github.com/AfonsoCord/artbench-generative-models): a VAE, a GAN and two diffusion models written from scratch in PyTorch, trained on 50,000 ArtBench-10 paintings and tuned with Optuna (19/20).
 
 ## Contact
